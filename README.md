@@ -80,4 +80,26 @@ All of the Traffic Analysis that I perform is done on a Ubuntu VM running the be
 - Bro:
 	- Intrusion Detection System
 - Whois Lookup
+
+## Windows Forensics
+- Eric Zimmerman's Tools
+    - A collection of powerful Windows forensic utilities for parsing event logs, registry hives, prefetch files, and many other artifacts. Use Get-ZimmermanTools to download all programs at once and keep your tool set current.
+- KAPE
+    - A triage and evidence collection tool that quickly gathers and processes targeted data from live or mounted systems.
+- Arsenal Image Mounter
+    - Mounts forensic disk images in Windows, allowing you to interact with evidence as if it were a local disk.
+- FTK Imager
+    - A trusted tool for acquiring forensic images, viewing disk contents, and exporting individual files or folders from evidence.
+- RegRipper 3.0 | RegRipper 4.0
+    - Extracts and interprets data from Windows registry hives using plugin-based parsing for key forensic artifacts. You may use either version for this course, but RegRipper 3.0 is more widely adopted.
+- Sysinternals Suite
+    - A comprehensive suite of system utilities from Microsoft for monitoring, troubleshooting, and analyzing Windows internals.
+- PhotoRec
+    - An open-source tool for carving deleted files from a variety of file systems.
+- NirSoft BrowsingHistoryView
+    - Aggregates browsing history from multiple browsers and profiles into a single, easy-to-read view.
+- Thumbs Viewer
+    - Parses legacy `Thumbs.db` files used by older versions of Windows to store thumbnail images.
+- Thumbcache Viewer
+    - Displays and exports thumbnail images stored in Windows thumbnail cache databases.
 	- IP Address Lookup Tool
